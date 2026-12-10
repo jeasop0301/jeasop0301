@@ -64,9 +64,9 @@ Apple 플랫폼(**macOS · iOS**)과 저지연 시스템, 그리고 데스크톱
 **🤖 Dolly: desktop AI agent** &nbsp;<sub>`Python` · `TypeScript` · macOS · private beta</sub>
 
 A desktop agent that writes code, runs it in a real terminal, and drives its own real browser, then checks its own work. The model is swappable (Grok, Claude, GPT, DeepSeek…), and each model is tuned against the same task suite.
-**Demo:** [grok-4.7 inside Dolly builds, tests and verifies a CLI on a live site →](https://github.com/jeasop0301/dolly-grok-demo)
+**Demo:** [grok-4.7 inside Dolly: parallel sub-agents, charts, Mac apps, schedules and a full coding task →](https://github.com/jeasop0301/dolly-grok-demo)
 
-<a href="https://github.com/jeasop0301/dolly-grok-demo"><img src="https://raw.githubusercontent.com/jeasop0301/dolly-grok-demo/main/media/dolly-grok-real.gif" width="640" alt="Dolly x Grok demo" /></a>
+<a href="https://github.com/jeasop0301/dolly-grok-demo"><img src="https://raw.githubusercontent.com/jeasop0301/dolly-grok-demo/main/media/dolly-grok-tour.gif" width="640" alt="Dolly x Grok demo" /></a>
 
 </td>
 </tr>
