@@ -1,9 +1,9 @@
 <!-- ===================== HEADER ===================== -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:11151C,100:F97316&height=180&section=header&text=jeasop0301&fontColor=ffffff&fontSize=50&fontAlignY=36&desc=Apple%20platform%20%26%20systems%20developer&descSize=15&descAlignY=56" alt="header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:11151C,100:F97316&height=180&section=header&text=jeasop0301&fontColor=ffffff&fontSize=50&fontAlignY=36&desc=AI%20agents%2C%20Apple%20platforms%20%26%20systems&descSize=15&descAlignY=56" alt="header" />
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=F97316&center=true&vCenter=true&width=520&lines=Swift+for+apps%2C+Rust+for+the+hard+parts;Reads+your+Mac+like+a+thermal+camera;Honest%2C+local-first+software" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=F97316&center=true&vCenter=true&width=520&lines=Building+Dolly%3A+a+desktop+AI+agent;Code%2C+terminal+and+a+real+browser+in+one+loop;Swift+for+apps%2C+Rust+for+the+hard+parts" alt="typing" />
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=jeasop0301&label=Profile%20views&color=6b7280&style=flat-square" alt="views" />
@@ -21,14 +21,16 @@
 
 ## About
 
-Apple 플랫폼(**macOS · iOS**)과 저지연 시스템을 만드는 인디 개발자입니다.
-**Swift**로 앱을, **Rust**로 성능이 중요한 부분을 씁니다.
+I build **Dolly**, a desktop AI agent for macOS, along with Apple-platform apps and low-latency systems.
+Dolly runs coding work (files, terminal, tests) and a real, user-owned browser in a single agent loop. Every model, Grok included, goes through the same task suite.
 
-- **정직한 설계** — 측정 불가는 `0`이 아니라 '측정 불가'로.
-- **로컬 우선 · 프라이버시** — 계정도, 원격 텔레메트리도 없이.
-- **작고 뾰족한 도구** — 하나를 제대로 하는 메뉴바 앱과 CLI.
+Apple 플랫폼(**macOS · iOS**)과 저지연 시스템, 그리고 데스크톱 AI 에이전트 **Dolly**를 만드는 인디 개발자입니다.
 
-> **Now** — Kelvin의 배터리 코치와 betterparsec의 저지연 전송을 다듬는 중.
+- **정직한 설계**: 측정하지 못한 값은 `0`이 아니라 '측정 불가'로 표시합니다.
+- **로컬 우선 · 프라이버시**: 비밀번호는 금고에 두고, 모델 컨텍스트에는 넣지 않습니다.
+- **작고 뾰족한 도구**: 하나를 제대로 하는 앱과 CLI를 만듭니다.
+
+> **Now**: Dolly에 Grok 경로를 붙이는 중. [실제 앱 녹화 보기 →](https://github.com/jeasop0301/dolly-grok-demo)
 
 <br>
 
@@ -39,6 +41,7 @@ Apple 플랫폼(**macOS · iOS**)과 저지연 시스템을 만드는 인디 개
 <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" />
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
 <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
 
 **Platforms** &nbsp;
 <img src="https://img.shields.io/badge/macOS-111111?style=flat-square&logo=apple&logoColor=white" />
@@ -57,34 +60,30 @@ Apple 플랫폼(**macOS · iOS**)과 저지연 시스템을 만드는 인디 개
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
-**🌡️ [Kelvin](https://github.com/jeasop0301/thermomole)** &nbsp;<sub>`Swift` · macOS</sub>
+**🤖 Dolly: desktop AI agent** &nbsp;<sub>`Python` · `TypeScript` · macOS · private beta</sub>
 
-Apple Silicon 맥용 메뉴바 온도·배터리·메모리 모니터. 맥을 열화상 카메라처럼 읽고, 조작된 숫자 없이 정직하게. `kelvin` CLI 포함.
+A desktop agent that writes code, runs it in a real terminal, and drives its own real browser, then checks its own work. The model is swappable (Grok, Claude, GPT, DeepSeek…), and each model is tuned against the same task suite.
+**Demo:** [grok-4.7 inside Dolly builds, tests and verifies a CLI on a live site →](https://github.com/jeasop0301/dolly-grok-demo)
 
-</td>
-<td width="50%" valign="top">
-
-**🎮 [betterparsec](https://github.com/jeasop0301/betterparsec)** &nbsp;<sub>`Rust`</sub>
-
-Parsec을 대체하는 초저지연 원격 데스크톱/게임 스트리밍 스택. WebRTC·Sunshine·커스텀 저비트레이트 프로토콜·FEC.
+<a href="https://github.com/jeasop0301/dolly-grok-demo"><img src="https://raw.githubusercontent.com/jeasop0301/dolly-grok-demo/main/media/dolly-grok-real.gif" width="640" alt="Dolly x Grok demo" /></a>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**📶 [CelRoute](https://github.com/jeasop0301/celroute-support)** &nbsp;<sub>`Swift` · iOS + macOS</sub>
+**🌡️ Kelvin** &nbsp;<sub>`Swift` · macOS · private</sub>
 
-iPhone의 셀룰러 연결로 Mac의 트래픽을 라우팅하는 테더링 앱. 개인정보를 로컬에 두는 설계.
+Apple Silicon 맥용 메뉴바 온도·배터리·메모리 모니터. 맥을 열화상 카메라처럼 읽고, 조작된 숫자 없이 정직하게 보여줍니다. `kelvin` CLI 포함.
 
 </td>
 <td width="50%" valign="top">
 
-**📚 [모든 저장소 →](https://github.com/jeasop0301?tab=repositories)**
+**🎮 betterparsec** &nbsp;<sub>`Rust` · private</sub>
 
-공개 프로젝트 전체를 둘러보세요.
+Parsec을 대체하는 초저지연 원격 데스크톱/게임 스트리밍 스택. WebRTC·Sunshine·커스텀 저비트레이트 프로토콜·FEC.
 
 </td>
 </tr>
