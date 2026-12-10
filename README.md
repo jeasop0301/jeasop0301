@@ -108,7 +108,6 @@ Parsec을 대체하는 초저지연 원격 데스크톱/게임 스트리밍 스�
 <img width="405" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jeasop0301&theme=github_dark_dimmed" alt="most used languages" />
 <img width="405" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=jeasop0301&theme=github_dark_dimmed" alt="most commit language" />
 
-<img width="820" src="https://github-readme-activity-graph.vercel.app/graph?username=jeasop0301&bg_color=22272e&color=F97316&line=F97316&point=ffffff&area=true&area_color=F97316&title_color=F97316&hide_border=true&custom_title=Contribution%20Graph" alt="activity graph" />
 
 <br><br>
 
