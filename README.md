@@ -1,5 +1,4 @@
 <!-- ===================== HEADER ===================== -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:11151C,100:F97316&height=180&section=header&text=jeasop0301&fontColor=ffffff&fontSize=50&fontAlignY=36&desc=AI%20agents%2C%20Apple%20platforms%20%26%20systems&descSize=15&descAlignY=56" alt="header" />
 
 <div align="center">
 
