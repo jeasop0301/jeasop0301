@@ -1,25 +1,32 @@
-# Building Dolly
+<div align="center">
+  <a href="https://github.com/jeasop0301/dolly-grok-demo">
+    <img src="./assets/dolly-profile-hero.svg" width="100%" alt="Dolly for macOS. Give it a task. See it through. Write code, browse the web, work in Mac apps, and verify the result in one conversation.">
+  </a>
 
-**A desktop AI agent for macOS that works across code, the browser, and Mac apps.**
+  <br><br>
+  <strong>One macOS agent for code, the web, and Mac apps.</strong>
+  <br><br>
 
-I build tools for macOS and iOS. Dolly is where I’m putting most of that work: you give it a task, and it can edit files, run commands, use a real browser, and check the result without leaving the conversation.
+  <a href="https://github.com/jeasop0301/dolly-grok-demo"><strong>Watch Dolly in action&nbsp; →</strong></a>
+  <br>
+  <sub>Real app recording · macOS · In development</sub>
+</div>
 
-[**Watch Dolly in action →**](https://github.com/jeasop0301/dolly-grok-demo)
+<br>
 
 <a href="https://github.com/jeasop0301/dolly-grok-demo">
-  <img src="https://raw.githubusercontent.com/jeasop0301/dolly-grok-demo/main/media/dolly-grok-tour.gif" alt="Dolly for macOS: browser research, parallel agents, a chart, and a scheduled task" width="740">
+  <img src="https://raw.githubusercontent.com/jeasop0301/dolly-grok-demo/main/media/dolly-grok-tour.gif" width="100%" alt="Real Dolly walkthrough: parallel research, an in-chat chart, the Mac Calculator, and a scheduled job.">
 </a>
 
-### What the demo shows
+### From a brief to a checked result
 
-- **Research across tools.** Three agents read separate browser tabs. Dolly checks their numbers, draws a chart in the conversation, and verifies the calculation in the Mac Calculator app.
-- **Code with a live check.** Dolly builds a small Python CLI, runs its 14 unit tests, then tries it against a real product page.
-- **Work that can repeat.** Dolly turns the checked command into a scheduled job that only reports a matching result.
+**Build it.** Dolly writes a CLI, runs its tests, and checks it against a live page.  
+**Check it.** Parallel agents gather the data. Dolly rechecks the numbers and verifies them in the Mac Calculator.  
+**Run it again.** Turn a tested command into a scheduled job that only reports the result you asked for.
 
-I test different models on the same tasks so I can tell when a change improves the harness, not just the demo. Dolly’s source is private; the recordings, evaluation notes, and example code are public in the [demo repo](https://github.com/jeasop0301/dolly-grok-demo).
+[**Explore the recordings and example code →**](https://github.com/jeasop0301/dolly-grok-demo)
 
 ---
 
-macOS용 데스크톱 AI 에이전트 **Dolly**를 만들고 있습니다. 코드 작성부터 브라우저 조사, Mac 앱 조작, 결과 검증까지 한 대화에서 이어가는 도구입니다.
-
-[Email](mailto:jeasop0301@gmail.com)
+**Dolly**는 코드, 웹, Mac 앱을 한 대화에서 다루고 결과까지 검증하는 macOS 에이전트입니다.  
+[Contact](mailto:jeasop0301@gmail.com)

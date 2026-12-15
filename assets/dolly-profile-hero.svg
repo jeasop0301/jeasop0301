@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="470" viewBox="0 0 1120 470" role="img" aria-labelledby="title desc">
+  <title id="title">Dolly for macOS. Give it a task. See it through.</title>
+  <desc id="desc">Dark product banner with a warm amber illustration connecting Code, Web, and Mac apps.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#111315"/><stop offset="1" stop-color="#202321"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#de9c5f" stop-opacity=".23"/><stop offset="1" stop-color="#de9c5f" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#f2eee4" stroke-opacity=".08"/>
+    </pattern>
+    <linearGradient id="glass" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#282a27"/><stop offset="1" stop-color="#191b1a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1120" height="470" rx="26" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1118" height="468" rx="25" fill="none" stroke="#42433c"/>
+  <circle cx="880" cy="232" r="230" fill="url(#glow)"/>
+  <rect x="652" y="26" width="426" height="418" rx="22" fill="url(#grid)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="64" y="55" width="31" height="31" rx="9" fill="#ebb68a"/>
+    <path d="M73 63h5.2c5.7 0 8.7 3.2 8.7 7.5s-3 7.5-8.7 7.5H73zm4 3.4v8.2h1.5c2.7 0 4.4-1.5 4.4-4.1s-1.7-4.1-4.4-4.1z" fill="#181b19"/>
+    <text x="108" y="77" fill="#f5efe6" font-size="24" font-weight="700" letter-spacing="2">DOLLY</text>
+    <text x="219" y="76" fill="#aaa99c" font-size="16" letter-spacing="2">FOR MACOS</text>
+    <text x="61" y="195" fill="#f7f3eb" font-size="72" font-weight="700" letter-spacing="-2">Give it a task.</text>
+    <text x="61" y="282" fill="#ebb68a" font-size="72" font-weight="700" letter-spacing="-2">See it through.</text>
+    <text x="66" y="348" fill="#d1cec2" font-size="24">Write code. Browse the web. Work in Mac apps.</text>
+    <text x="66" y="383" fill="#aaa99e" font-size="24">Verify the result in the same conversation.</text>
+    <g stroke="#d9a172" stroke-width="1.5" fill="none">
+      <circle cx="860" cy="232" r="151" stroke-opacity=".32"/>
+      <circle cx="860" cy="232" r="112" stroke-opacity=".19" stroke-dasharray="3 7"/>
+      <path d="M760 126h35l31 54m111 53h49m-185 59-29 46h-29" stroke-opacity=".75"/>
+    </g>
+    <g fill="url(#glass)" stroke="#655344">
+      <rect x="665" y="101" width="120" height="50" rx="13"/>
+      <rect x="963" y="208" width="104" height="50" rx="13"/>
+      <rect x="652" y="313" width="125" height="50" rx="13"/>
+      <rect x="793" y="165" width="134" height="134" rx="32" stroke="#c38c60"/>
+    </g>
+    <path d="M832 192h22c25 0 40 15 40 40s-15 40-40 40h-22zm17 15v50h6c14 0 22-9 22-25s-8-25-22-25z" fill="#ebb68a"/>
+    <g fill="#f1e5d7" font-size="17" font-weight="700">
+      <text x="687" y="132">Code</text>
+      <text x="987" y="239">Web</text>
+      <text x="671" y="344">Mac apps</text>
+    </g>
+    <circle cx="756" cy="126" r="5" fill="#ebb68a"/>
+    <circle cx="1044" cy="233" r="5" fill="#ebb68a"/>
+    <circle cx="766" cy="338" r="5" fill="#ebb68a"/>
+  </g>
+</svg>
